@@ -1,0 +1,11 @@
+{
+  "name": "numerano-deployment",
+  "version": "1.0.0",
+  "scripts": {
+    "login": "firebase login",
+    "deploy": "firebase deploy --only functions"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}
