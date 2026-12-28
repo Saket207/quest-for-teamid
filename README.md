@@ -4,11 +4,9 @@
 
 Numerano is an immersive, gamified web experience designed for the "PhestoMatrix" math festival. It serves as the central hub for team registration, event information, and interactive engagement. Built with a "Science Fiction / Arcade" aesthetic, it combines modern web technologies with purposeful UX to create a memorable registration journey.
 
-![Numerano Screenshot]
-*(Note: Add a screenshot of your homepage here)*
+<img alt="Numerano home page" src="https://github.com/user-attachments/assets/1ee17f2f-304c-4412-9453-a9d621f42bdb" />
 
-## � Features<img width="2842" height="1487" alt="Screenshot 2025-12-12 223954" src="https://github.com/user-attachments/assets/1ee17f2f-304c-4412-9453-a9d621f42bdb" />
-
+## ✨ Features
 
 ### 🎮 **Gamified Registration Flow**
 A step-by-step interactive wizard that guides users through the registration process:
@@ -41,7 +39,7 @@ A step-by-step interactive wizard that guides users through the registration pro
 - **Animations**: [Framer Motion](https://www.framer.com/motion/) - Smooth page transitions and micro-interactions.
 - **Backend / Database**: [Firebase](https://firebase.google.com/) (Firestore, Auth, Hosting).
 - **Utilities**:
-  - `emailjs-com` for transactional emails.
+  - `@emailjs/browser` for transactional emails.
   - `react-google-recaptcha` for security.
   - `lucide-react` for iconography.
 
@@ -119,4 +117,3 @@ Contributions are welcome! Please fork the repository and submit a pull request 
 3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-6. 
